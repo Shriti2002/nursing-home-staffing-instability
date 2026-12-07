@@ -2,7 +2,7 @@
 
 **Written:** December 7, 2026, **before** testing any of these questions.
 **Data so far:** CMS daily nurse staffing, April–June 2026, 14,356 nursing homes (after cleaning).
-
+**Note:** Committed after building the one-row-per-home summary, but before looking at any ownership, size or inspection data.
 ## Background
 In my first analysis (`notebooks/02_staffing_analysis.ipynb`), I found that residents get about **8% less hands-on nurse care on weekends** (about 18 fewer minutes per resident per day), and that homes differ a lot: about 1 in 25 homes drop more than 20%, while about 1 in 15 don't drop at all. The questions below follow from that.
 
