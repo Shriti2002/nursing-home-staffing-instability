@@ -1,0 +1,8 @@
+weekday,day_order,is_weekend,rn_hprd,lpn_hprd,aide_hprd,handson_hprd
+Monday,1,false,0.484,0.788,2.376,3.648
+Tuesday,2,false,0.493,0.805,2.427,3.725
+Wednesday,3,false,0.493,0.808,2.433,3.735
+Thursday,4,false,0.489,0.802,2.42,3.711
+Friday,5,false,0.479,0.785,2.369,3.633
+Saturday,6,true,0.449,0.719,2.243,3.41
+Sunday,7,true,0.444,0.712,2.205,3.36
