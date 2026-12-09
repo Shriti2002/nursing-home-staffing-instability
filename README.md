@@ -6,7 +6,7 @@ Short answer: no. Across 14,347 homes, hands-on care drops about 8% on Saturdays
 
 It's also timely. In February 2026 the federal minimum staffing rule (3.48 care hours per resident per day) was repealed before it ever took effect. My data covers April to June 2026, the first full quarter after that.
 
-Dashboard: https://public.tableau.com/views/TheWeekendGap/Dashboard1
+Dashboard: https://public.tableau.com/app/profile/trupti.shriyan1161/viz/TheWeekendGap/Dashboard1
 
 Tools: BigQuery (SQL), Python (pandas, statsmodels), Tableau Public
 
